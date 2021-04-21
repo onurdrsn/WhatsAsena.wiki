@@ -1,0 +1,1 @@
+[TR KURULUM](https://github.com/phaticusthiccy/WhatsAsenaDuplicated/wiki/%F0%9F%87%B9%F0%9F%87%B7-WhatsAsena-Nas%C4%B1l-Kurulur%3F)
