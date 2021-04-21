@@ -1,2 +1,2 @@
-[How to Setup WhatsAsena](https://github.com/phaticusthiccy/WhatsAsenaDuplicated/wiki/%F0%9F%87%AC%F0%9F%87%A7-How-to-Setup-WhatsAsena)
+[How to Setup WhatsAsena](https://github.com/phaticusthiccy/WhatsAsenaDuplicated/wiki/%F0%9F%87%AC%F0%9F%87%A7-How-to-Setup-WhatsAsena)<br>
 [TR KURULUM](https://github.com/phaticusthiccy/WhatsAsenaDuplicated/wiki/%F0%9F%87%B9%F0%9F%87%B7-WhatsAsena-Nas%C4%B1l-Kurulur%3F)
