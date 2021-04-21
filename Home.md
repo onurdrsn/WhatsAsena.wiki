@@ -1,0 +1,1 @@
+[Online QR](https://replit.com/@onur55tr/HollowPureWatchdog)
