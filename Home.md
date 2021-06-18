@@ -1,1 +1,2 @@
 [Online QR](https://replit.com/@onur55tr/HollowPureWatchdog)
+[DEPLOY](https://dashboard.heroku.com/new?button-url=https://github.com/onur55-tr/WhatsAsena&template=https://github.com/onur55-tr/WhatsAsena)
