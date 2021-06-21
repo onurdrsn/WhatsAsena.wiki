@@ -1,2 +1,2 @@
-[Online QR](https://replit.com/@onur55tr/HollowPureWatchdog)<br>
+[Online QR](https://replit.com/@onur55tr/HollowPureWatchdog)<br> -->NOT WORKING! READ THE SIDE.
 [DEPLOY](https://dashboard.heroku.com/new?button-url=https://github.com/onur55-tr/WhatsAsena&template=https://github.com/onur55-tr/WhatsAsena)
